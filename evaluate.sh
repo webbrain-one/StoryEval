@@ -1,6 +1,7 @@
 #### debug mode for gpt4o ####
 python evaluate.py \
     --eval_model_type gpt4o \
+    --openai_key "YOUR_GENERAL_OPENAI_KEY" \
     --api_key "" \
     --api_base "" \
     --deployment_name "" \
